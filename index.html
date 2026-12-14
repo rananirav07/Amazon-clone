@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project</title>
+    <title>Amazon Clone</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
 </head>
@@ -22,15 +22,19 @@
                 </div>
             </div>
 
-            <div class="search">
-                <select class="all">
+            <form class="search" role="search">
+                <select class="all" aria-label="Search category">
                     <option value="all">All</option>
+                    <option value="gaming">Gaming</option>
+                    <option value="cookware">Cookware</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="decor">Home décor</option>
                 </select>
-                <input type="text" placeholder="Search Amazon" class="input">
-                <div class="searchicon">
-                     <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-            </div>
+                <input type="search" placeholder="Search Amazon" class="input" aria-label="Search products">
+                <button type="submit" class="searchicon" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                </button>
+            </form>
 
             <div class="navbar-sign border">
                 <p><span>Hello,sign in</span></p>
@@ -47,21 +51,21 @@
                 </div>
             </div>
 
-            <div class="cart border">
-                <i class="fa-solid fa-cart-shopping"></i>
-                Cart
-            </div>
+            <button type="button" class="cart border">
+                <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                Cart<span class="cart-count" hidden></span>
+            </button>
         </div>
 
 
         <div class="panel">
             <div class="allicon border">
                 <i class="fa-solid fa-bars"></i>
-                 <a href="#">All</a>
+                <button type="button" class="browse-all">All</button>
             </div>
 
             <div class="panelitems ">
-                <a href="https://www.amazon.com/gp/goldbox?ref_=nav_cs_gb" target="-blank"class="border">Today's Deals</a>
+                <a href="https://www.amazon.com/gp/goldbox?ref_=nav_cs_gb" target="_blank" class="border">Today's Deals</a>
                 <a href="https://www.amazon.com/gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc" target="_blank" class="border">Gift Cards</a>
                 <a href="https://www.amazon.com/b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell"  target="_blank" class="border">Sell</a>
                 <a href="https://www.amazon.com/registries?ref_=nav_cs_registry&ref_=nav_cs_registry"  target="_blank" class="border">Registry</a>
@@ -78,12 +82,12 @@
         </div>
     </div>
 
-    <div class="box">
+    <main class="box" aria-label="Shop by category">
         <div class="box1 bborder">
             <div class="box1content">
                 <h2>Get your game on</h2>
             <div class="box1image" style="background-image: url('img1.jpg')"></div>
-            <a href="https://www.amazon.com/s?k=gaming&_encoding=UTF8&content-id=amzn1.sym.bd749ccd-05a5-46df-9094-58bcc6398482&pd_rd_r=5118b96d-a1ed-414c-9420-01731859a330&pd_rd_w=OIJ8F&pd_rd_wg=4G3mz&pf_rd_p=bd749ccd-05a5-46df-9094-58bcc6398482&pf_rd_r=SG30AZ2491FWBT8C12JE&ref=pd_hp_d_atf_unk">Shop gaming</a>
+            <a href="https://www.amazon.com/s?k=gaming" data-category="gaming">Shop gaming</a>
             </div>
         </div>
 
@@ -93,7 +97,7 @@
             <div class="box1content">
                 <h2>Cookware</h2>   
             <div class="box1image" style="background-image: url('img2.jpg');"></div>
-            <a href="https://www.amazon.in/REDTIGER-F17-Elite-Channel-STARVIS/dp/B0F8NNYZPV/?_encoding=UTF8&pd_rd_w=I2L0Y&content-id=amzn1.sym.d5ab931f-4781-4e6f-b4f8-61a393869bd2&pf_rd_p=d5ab931f-4781-4e6f-b4f8-61a393869bd2&pf_rd_r=NBNQGA4QDXB7CF28C9DE&pd_rd_wg=NoXoF&pd_rd_r=3dc9ecef-d3cb-4507-b1ca-54074e3864b2&ref_=pd_hp_d_btf_ls_gwc_pc_en2_&th=1">Shop Electronics</a>
+            <a href="https://www.amazon.com/s?k=cookware" data-category="cookware">Shop cookware</a>
             </div>
 
         </div>
@@ -102,7 +106,7 @@
             <div class="box1content">
                 <h2>Electronics</h2>
             <div class="box1image" style="background-image:url('img3.jpg')"></div>
-            <a href="https://www.amazon.com/s?k=gaming&_encoding=UTF8&content-id=amzn1.sym.bd749ccd-05a5-46df-9094-58bcc6398482&pd_rd_r=5118b96d-a1ed-414c-9420-01731859a330&pd_rd_w=OIJ8F&pd_rd_wg=4G3mz&pf_rd_p=bd749ccd-05a5-46df-9094-58bcc6398482&pf_rd_r=SG30AZ2491FWBT8C12JE&ref=pd_hp_d_atf_unk">Shop gaming</a>
+            <a href="https://www.amazon.com/s?k=electronics" data-category="electronics">Shop electronics</a>
             </div>
 
         </div>
@@ -111,17 +115,18 @@
             <div class="box1content">
                 <h2>Home Decorating Items</h2>
             <div class="box1image" style="background-image:url(img4.jpg)"></div>
-            <a href="https://www.amazon.in/TheMakerly-Traditional-Painting-Krishna-Religious/dp/B0GS2C3ZYZ/?_encoding=UTF8&pd_rd_w=Sjo02&content-id=amzn1.sym.3ff6385d-eda1-40fb-adf6-ca5402dcea7d&pf_rd_p=3ff6385d-eda1-40fb-adf6-ca5402dcea7d&pf_rd_r=NBNQGA4QDXB7CF28C9DE&pd_rd_wg=NoXoF&pd_rd_r=3dc9ecef-d3cb-4507-b1ca-54074e3864b2&ref_=pd_hp_d_btf_NAMBOTTLES&th=1">Keep Shoping</a>
+            <a href="https://www.amazon.com/s?k=home+decor" data-category="decor">Shop home décor</a>
             </div>
 
         </div>
 
-    </div>
+        <p class="no-matches" role="status" hidden>No products found. Try a different search or category.</p>
+    </main>
 
 
     <footer>
 
-        <div class="footer_panel1">Back to top</div>
+        <button type="button" class="footer_panel1">Back to top</button>
 
         <div class="footer_panel2">
             <ul>
@@ -193,6 +198,22 @@
 
 
     </footer>
+    <dialog class="shop-dialog" aria-labelledby="shop-title">
+        <div class="shop-header">
+            <h2 id="shop-title" tabindex="-1"></h2>
+            <form method="dialog">
+                <button class="shop-close" aria-label="Close">×</button>
+            </form>
+        </div>
+        <p class="shop-summary"></p>
+        <ul class="shop-items"></ul>
+        <div class="shop-footer">
+            <p class="shop-total" hidden></p>
+            <button type="button" class="shop-switch"></button>
+        </div>
+        <p class="shop-status" role="status"></p>
+    </dialog>
+
     <script src="script.js"></script>
     
     

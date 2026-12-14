@@ -1,6 +1,6 @@
 # 🛒 Amazon Clone
 
-A responsive front-end clone of the Amazon homepage built using **HTML5** and **CSS3**. This project recreates the layout and design of Amazon's landing page to practice modern web development concepts and responsive design.
+A responsive front-end clone of the Amazon homepage built using **HTML5**, **CSS3**, and **JavaScript**. This project recreates the layout and design of Amazon's landing page to practice modern web development concepts and responsive design.
 
 ---
 
@@ -9,7 +9,9 @@ A responsive front-end clone of the Amazon homepage built using **HTML5** and **
 - Amazon-inspired homepage layout
 - Responsive navigation bar
 - Hero banner section
-- Product category cards
+- Product category cards and a searchable demo catalog
+- Category filtering and cart quantity controls with a running subtotal
+- Cart saved in the current browser
 - Footer similar to Amazon
 - Responsive design for different screen sizes
 - Clean and organized code structure
@@ -20,6 +22,7 @@ A responsive front-end clone of the Amazon homepage built using **HTML5** and **
 
 - HTML5
 - CSS3
+- JavaScript
 
 ---
 
@@ -29,7 +32,8 @@ A responsive front-end clone of the Amazon homepage built using **HTML5** and **
 amazon-clone
 │── index.html
 │── style.css
-│── images/
+│── script.js
+│── Image assets
 └── README.md
 ```
 
@@ -41,7 +45,7 @@ amazon-clone
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
-No installation or additional software is required.
+No installation or additional software is required. The catalog and prices are for demonstration. The cart uses local browser storage.
 
 ---
 
@@ -76,9 +80,6 @@ This project helped me learn:
 
 ## 🔮 Future Improvements
 
-- Add JavaScript for interactivity
-- Implement search functionality
-- Add shopping cart features
 - Connect with a backend database
 - Improve mobile responsiveness
 
