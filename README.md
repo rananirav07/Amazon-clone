@@ -1,5 +1,7 @@
 # 🛒 Amazon Clone
 
+**[Live Demo](https://rananirav07.github.io/Amazon-clone/)**
+
 A responsive front-end clone of the Amazon homepage built using **HTML5**, **CSS3**, and **JavaScript**. This project recreates the layout and design of Amazon's landing page to practice modern web development concepts and responsive design.
 
 ---
